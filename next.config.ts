@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {
+    agentUpgrade: "security",
     instantInsights: {
       // A área logada só renderiza no navegador, depois do refresh silencioso
       // (AuthContext); no servidor não há sessão nem conteúdo para pré-renderizar.
